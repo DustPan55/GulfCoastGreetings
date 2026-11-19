@@ -88,15 +88,51 @@ async function sendEmail(row: Record<string, any>, branding: Record<string, any>
   if (!res.ok) console.error('Resend', res.status, await res.text());
 }
 
+
+async function sendReviewRequest(email: string, name: string) {
+  if (!env('RESEND_API_KEY') || !email) return;
+  const site = 'https://gulfcoastgreetingstx.com';
+  const html = `<div style="font-family:sans-serif;max-width:520px;margin:0 auto;color:#20303c">
+    <p>Hi${name ? ' ' + esc(name) : ''},</p>
+    <p>Thank you for your order from Gulf Coast Greetings! We hope you love it.</p>
+    <p>If you have a moment, we'd really appreciate a quick review. It helps other hosts and realtors find us.</p>
+    <p style="text-align:center;margin:28px 0"><a href="${site}/reviews.html" style="background:#3f8f8b;color:#fff;text-decoration:none;padding:12px 28px;border-radius:99px;font-weight:bold;font-size:15px">Leave a review</a></p>
+    <p style="color:#5f7382;font-size:13px">Warm Welcomes. Lasting Memories.<br/>Gulf Coast Greetings · Rockport, Texas</p>
+  </div>`;
+  const res = await fetch('https://api.resend.com/emails', {
+    method: 'POST',
+    headers: { 'Authorization': 'Bearer ' + env('RESEND_API_KEY'), 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      from: env('ALERT_FROM'), to: [email], reply_to: env('ALERT_TO'),
+      subject: 'How did we do? Leave a review for Gulf Coast Greetings', html,
+    }),
+  });
+  if (!res.ok) console.error('review email', res.status, await res.text());
+}
+
 Deno.serve(async req => {
   if (req.method !== 'POST') return new Response('POST only', { status: 405 });
   const body = await req.text();
+  let event: any;
+  try { event = JSON.parse(body); } catch { return new Response('Bad JSON', { status: 400 }); }
+
+  // Admin panel can request a review email. Verify the caller is an admin via their Supabase JWT.
+  if (event?.action === 'review_request' && event?.email) {
+    const jwt = req.headers.get('authorization')?.replace(/^Bearer /i, '');
+    if (!jwt) return new Response('Unauthorized', { status: 401 });
+    const { data: { user }, error: authErr } = await db.auth.getUser(jwt);
+    if (authErr || !user) return new Response('Unauthorized', { status: 401 });
+    const { data: admin } = await db.from('gcg_admins').select('user_id').eq('user_id', user.id).maybeSingle();
+    if (!admin) return new Response('Not an admin', { status: 403 });
+    await sendReviewRequest(event.email, event.name || '');
+    return new Response('ok', { status: 200 });
+  }
+
+  // Square webhook events: verify the HMAC signature.
   if (!(await validSignature(body, req.headers.get('x-square-hmacsha256-signature') ?? ''))) {
     return new Response('Bad signature', { status: 401 });
   }
 
-  let event: any;
-  try { event = JSON.parse(body); } catch { return new Response('Bad JSON', { status: 400 }); }
   const payment = event?.data?.object?.payment;
   if (!['payment.created', 'payment.updated'].includes(event?.type) || payment?.status !== 'COMPLETED' || !payment.order_id) {
     return new Response('ignored', { status: 200 });

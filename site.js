@@ -89,7 +89,7 @@
         <div class="form-msg" id="minMsg" role="status" style="margin:0 0 12px"></div>
         <button class="btn btn-primary" id="checkoutBtn" style="width:100%;justify-content:center">Checkout →</button>
         <div class="form-msg" id="checkoutMsg" role="status"></div>
-        <p class="fine">A thank-you card is included with every basket. Please Note: Due to high order volume and customized orders, processing and delivery times may occasionally be delayed.</p>
+        <p class="fine">A personalized thank-you card is provided with every basket for you to present to your client. Please Note: Due to high order volume and customized orders, processing and delivery times may occasionally be delayed.</p>
       </div>
     </aside>
     <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">

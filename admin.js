@@ -58,6 +58,19 @@
   const fail = err => { console.error(err); flash($('appMsg'), 'err', 'Something went wrong loading this list. Please refresh the page.'); };
 
   /* ---------- Orders ---------- */
+  async function requestReview(email, name){
+    try {
+      const { data: { session } } = await sb.auth.getSession();
+      const r = await fetch(GCG_URL + '/functions/v1/square-webhook', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + (session?.access_token || '') },
+        body: JSON.stringify({ action: 'review_request', email, name }),
+      });
+      if(r.ok) alert('Review request sent to ' + email);
+      else alert('Could not send the review email. The order is still marked fulfilled.');
+    } catch(e){ console.error(e); alert('Could not send the review email.'); }
+  }
+
   async function loadOrders(){
     const el = $('orders'); el.innerHTML = '<p class="adm-empty">Loading…</p>';
     const { data: orders, error } = await sb.from('gcg_orders').select('*').eq('status', status).order('created_at', { ascending: status === 'pending' });
@@ -82,6 +95,11 @@
       const next = b.dataset.set;
       const { error: uErr } = await sb.from('gcg_orders').update({ status: next, fulfilled_at: next === 'fulfilled' ? new Date().toISOString() : null }).eq('id', +b.dataset.id);
       if(uErr){ b.disabled = false; fail(uErr); return; }
+      // On fulfill: offer to send a review request email
+      if(next === 'fulfilled' && b.dataset.email){
+        const send = confirm('Order marked fulfilled.\n\nSend a "review your purchase" email to ' + b.dataset.email + '?');
+        if(send) await requestReview(b.dataset.email, b.dataset.cname || '');
+      }
       loadOrders();
     });
   }
@@ -104,7 +122,7 @@
       o.customer_phone ? `<a href="tel:${esc(o.customer_phone.replace(/[^\d+]/g, ''))}">${esc(o.customer_phone)}</a>` : ''
     ].filter(Boolean).join('<br>') || '<span style="color:var(--muted)">No contact details</span>';
     const action = o.status === 'pending'
-      ? `<button class="btn btn-teal" data-set="fulfilled" data-id="${o.id}">Mark fulfilled</button>`
+      ? `<button class="btn btn-teal" data-set="fulfilled" data-id="${o.id}" data-email="${esc(o.customer_email || '')}" data-cname="${esc(o.customer_name || '')}">Mark fulfilled</button>`
       : `<button class="btn btn-ghost" data-set="pending" data-id="${o.id}">Move back to pending</button>`;
     return `<article class="ord">
       <div class="ord-top"><h3>${esc(name)}</h3><span class="when">${when(o.created_at)}${o.fulfilled_at ? ' · fulfilled ' + when(o.fulfilled_at) : ''}</span></div>
