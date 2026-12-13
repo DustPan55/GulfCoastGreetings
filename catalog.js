@@ -190,8 +190,8 @@ window.GCG_CATALOG = {
       material: 'hyacinth' },
     { id: 'rc-09', category: 'realtor', num: 9, name: 'Realtor Basket #9', price: 164.95,
       photos: [
-        { src: 'assets/baskets/basket-09-2.webp', alt: 'Realtor Basket #9' },
-        { src: 'assets/baskets/basket-09-1.webp', alt: 'Realtor Basket #9, another view' },
+        { src: 'assets/baskets/basket-09-1.webp', alt: 'Realtor Basket #9' },
+        { src: 'assets/baskets/basket-09-2.webp', alt: 'Realtor Basket #9, another view' },
         { src: 'assets/baskets/item-mini-jelly.webp', alt: 'Jelly', gallery: false },
         { src: 'assets/baskets/item-blue-praline.webp', alt: 'Pecan praline', gallery: false },
         { src: 'assets/baskets/item-coasters.webp', alt: 'Resin coasters', gallery: false },
@@ -202,8 +202,8 @@ window.GCG_CATALOG = {
       material: 'hyacinth' },
     { id: 'rc-10', category: 'realtor', num: 10, name: 'Realtor Basket #10', price: 170.1,
       photos: [
-        { src: 'assets/baskets/basket-10-1.webp', alt: 'Realtor Basket #10' },
-        { src: 'assets/baskets/basket-10-2.webp', alt: 'Realtor Basket #10, another view' },
+        { src: 'assets/baskets/basket-10-2.webp', alt: 'Realtor Basket #10' },
+        { src: 'assets/baskets/basket-10-1.webp', alt: 'Realtor Basket #10, another view' },
         { src: 'assets/baskets/item-honey.webp', alt: 'Honey', gallery: false }
       ],
       items: [['Bushel basket', 'Basket'], ['Coastal coffee mug', '1'], ['Peony goat milk soap', '3 oz'], ['Jam', '16 oz'], ['Honey', '1 lb'], ['Champagne glasses', '2'], ['Cinnamon pecans', '6 oz'], ['Coffee', '8 oz'], ['Saltwater taffy', '3 oz'], ['Popcorn', '1.5 oz'], ['Resin charcuterie board', '16 × 10 in']],
