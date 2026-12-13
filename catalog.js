@@ -97,29 +97,29 @@ window.GCG_CATALOG = {
        Contents and pricing from the customer's Dec 11 2026 update. */
     { id: 'rc-01', category: 'realtor', num: 1, name: 'Realtor Basket #1', price: 67,
       photos: [
-        { src: 'assets/baskets/basket-01-2.webp', alt: 'Realtor Basket #1' },
-        { src: 'assets/baskets/basket-01-1.webp', alt: 'Realtor Basket #1, another view' }
+        { src: 'assets/baskets/basket-01-1.webp', alt: 'Realtor Basket #1' },
+        { src: 'assets/baskets/basket-01-2.webp', alt: 'Realtor Basket #1, another view' }
       ],
       items: [['Small bushel basket', 'Basket'], ['Popcorn', '2.6 oz'], ['Honey', '1 lb'], ['Peony goat milk soap', '3 oz'], ['Jelly', '2 oz'], ['Olive oil', '2 oz'], ['Pecan pralines', '2']],
       material: 'bushel' },
     { id: 'rc-02', category: 'realtor', num: 2, name: 'Realtor Basket #2', price: 91.75,
       photos: [
-        { src: 'assets/baskets/basket-02-1.webp', alt: 'Realtor Basket #2' },
-        { src: 'assets/baskets/basket-02-2.webp', alt: 'Realtor Basket #2, another view' }
+        { src: 'assets/baskets/basket-02-2.webp', alt: 'Realtor Basket #2' },
+        { src: 'assets/baskets/basket-02-1.webp', alt: 'Realtor Basket #2, another view' }
       ],
       items: [['Small bushel basket', 'Basket'], ['Cinnamon pecans', '6 oz'], ['Pecan pralines', '2'], ['Jelly', '2 oz'], ['Peony goat milk soap', '3 oz'], ['Olive oil', '2 oz'], ['Honey', '1 lb'], ['Coastal coffee mug', '1']],
       material: 'bushel' },
     { id: 'rc-03', category: 'realtor', num: 3, name: 'Realtor Basket #3', price: 139.18,
       photos: [
-        { src: 'assets/baskets/basket-03-1.webp', alt: 'Realtor Basket #3' },
-        { src: 'assets/baskets/basket-03-2.webp', alt: 'Realtor Basket #3, another view' }
+        { src: 'assets/baskets/basket-03-2.webp', alt: 'Realtor Basket #3' },
+        { src: 'assets/baskets/basket-03-1.webp', alt: 'Realtor Basket #3, another view' }
       ],
       items: [['Bushel basket', 'Basket'], ['Candle', '14.5 oz'], ['Coastal coffee mug', '1'], ['Honey', '1 lb'], ['Peony goat milk soap', '3 oz'], ['Cinnamon pecans', '6 oz'], ['Pecan pralines', '2'], ['Saltwater taffy', '3 oz'], ['Coffee', '8 oz'], ['Popcorn', '3.5 oz'], ['Coastal tea towel', '1']],
       material: 'bushel' },
     { id: 'rc-04', category: 'realtor', num: 4, name: 'Realtor Basket #4', price: 144.33,
       photos: [
-        { src: 'assets/baskets/basket-04-2.webp', alt: 'Realtor Basket #4' },
-        { src: 'assets/baskets/basket-04-1.webp', alt: 'Realtor Basket #4, another view' }
+        { src: 'assets/baskets/basket-04-1.webp', alt: 'Realtor Basket #4' },
+        { src: 'assets/baskets/basket-04-2.webp', alt: 'Realtor Basket #4, another view' }
       ],
       items: [['Bushel basket', 'Basket'], ['Candle', '14.5 oz'], ['Coastal coffee mug', '1'], ['Honey', '1 lb'], ['Cinnamon pecans', '6 oz'], ['Coffee', '8 oz'], ['Popcorn', '5.3 oz'], ['Peony goat milk soap', '3 oz'], ['Jelly', '2 oz'], ['Pecan pralines', '2'], ['Saltwater taffy', '3 oz'], ['Olive oil', '2 oz']],
       material: 'bushel' },
@@ -132,22 +132,22 @@ window.GCG_CATALOG = {
       material: 'bushel' },
     { id: 'rc-06', category: 'realtor', num: 6, name: 'Realtor Basket #6', price: 154.64,
       photos: [
-        { src: 'assets/baskets/basket-06-2.webp', alt: 'Realtor Basket #6' },
-        { src: 'assets/baskets/basket-06-1.webp', alt: 'Realtor Basket #6, another view' }
+        { src: 'assets/baskets/basket-06-1.webp', alt: 'Realtor Basket #6' },
+        { src: 'assets/baskets/basket-06-2.webp', alt: 'Realtor Basket #6, another view' }
       ],
       items: [['Cotton rope basket', 'Basket'], ['Candle', '14.5 oz'], ['Coastal coffee mug', '1'], ['Cinnamon pecans', '6 oz'], ['Peony goat milk soap', '3 oz'], ['Coffee', '8 oz'], ['Popcorn', '5 oz'], ['Coastal tea towel', '1'], ['Saltwater taffy', '3 oz'], ['Jelly', '1'], ['Pecan praline', '1'], ['Champagne glasses', '2']],
       material: 'cotton' },
     { id: 'rc-07', category: 'realtor', num: 7, name: 'Realtor Basket #7', price: 159.79,
       photos: [
-        { src: 'assets/baskets/basket-07-1.webp', alt: 'Realtor Basket #7' },
-        { src: 'assets/baskets/basket-07-2.webp', alt: 'Realtor Basket #7, another view' }
+        { src: 'assets/baskets/basket-07-2.webp', alt: 'Realtor Basket #7' },
+        { src: 'assets/baskets/basket-07-1.webp', alt: 'Realtor Basket #7, another view' }
       ],
       items: [['Water hyacinth basket', 'Basket'], ['Popcorn', '3.5 oz'], ['Champagne glasses', '2'], ['Saltwater taffy', '6 oz'], ['Pecans', '6 oz'], ['Peony goat milk soap', '3 oz'], ['Olive oil', '2 oz'], ['Pecan praline', '1'], ['Jelly', '2 oz'], ['Turkish towel “Salt Air and Sunshine”', '40 × 70 in'], ['Coastal coffee mugs', '2']],
       material: 'hyacinth' },
     { id: 'rc-08', category: 'realtor', num: 8, name: 'Realtor Basket #8', price: 164.95,
       photos: [
-        { src: 'assets/baskets/basket-08-1.webp', alt: 'Realtor Basket #8' },
-        { src: 'assets/baskets/basket-08-2.webp', alt: 'Realtor Basket #8, another view' }
+        { src: 'assets/baskets/basket-08-2.webp', alt: 'Realtor Basket #8' },
+        { src: 'assets/baskets/basket-08-1.webp', alt: 'Realtor Basket #8, another view' }
       ],
       items: [['Water hyacinth basket', 'Basket'], ['Candle', '14.5 oz'], ['Saltwater taffy', '3 oz'], ['Coastal coffee mug', '1'], ['Cinnamon pecans', '6 oz'], ['Coffee', '8 oz'], ['Turkish towel “Rockport”', '40 × 70 in'], ['Peony goat milk soap', '3 oz'], ['Popcorn', '5 oz'], ['Pecan pralines', '2'], ['Jam', '16 oz']],
       material: 'hyacinth' },
@@ -160,22 +160,22 @@ window.GCG_CATALOG = {
       material: 'hyacinth' },
     { id: 'rc-10', category: 'realtor', num: 10, name: 'Realtor Basket #10', price: 170.1,
       photos: [
-        { src: 'assets/baskets/basket-10-1.webp', alt: 'Realtor Basket #10' },
-        { src: 'assets/baskets/basket-10-2.webp', alt: 'Realtor Basket #10, another view' }
+        { src: 'assets/baskets/basket-10-2.webp', alt: 'Realtor Basket #10' },
+        { src: 'assets/baskets/basket-10-1.webp', alt: 'Realtor Basket #10, another view' }
       ],
       items: [['Bushel basket', 'Basket'], ['Coastal coffee mug', '1'], ['Peony goat milk soap', '3 oz'], ['Jam', '16 oz'], ['Honey', '1 lb'], ['Champagne glasses', '2'], ['Cinnamon pecans', '6 oz'], ['Coffee', '8 oz'], ['Saltwater taffy', '3 oz'], ['Popcorn', '1.5 oz'], ['Resin charcuterie board', '16 × 10 in']],
       material: 'bushel' },
     { id: 'rc-11', category: 'realtor', num: 11, name: 'Realtor Basket #11', price: 180.41,
       photos: [
-        { src: 'assets/baskets/basket-11-1.webp', alt: 'Realtor Basket #11' },
-        { src: 'assets/baskets/basket-11-2.webp', alt: 'Realtor Basket #11, another view' }
+        { src: 'assets/baskets/basket-11-2.webp', alt: 'Realtor Basket #11' },
+        { src: 'assets/baskets/basket-11-1.webp', alt: 'Realtor Basket #11, another view' }
       ],
       items: [['Cotton rope basket', 'Basket'], ['Coastal coffee mug', '1'], ['Candle', '14.5 oz'], ['Jam', '16 oz'], ['Cinnamon pecans', '6 oz'], ['Popcorn', '5.3 oz'], ['Coffee', '8 oz'], ['Pecan pralines', '2'], ['Saltwater taffy', '3 oz'], ['Resin charcuterie board', '16 × 10 in'], ['Peony goat milk soap', '3 oz']],
       material: 'cotton' },
     { id: 'rc-12', category: 'realtor', num: 12, name: 'Realtor Basket #12', price: 180.41, champagne: true,
       photos: [
-        { src: 'assets/baskets/basket-12-1.webp', alt: 'Realtor Basket #12' },
-        { src: 'assets/baskets/basket-12-2.webp', alt: 'Realtor Basket #12, another view' }
+        { src: 'assets/baskets/basket-12-2.webp', alt: 'Realtor Basket #12' },
+        { src: 'assets/baskets/basket-12-1.webp', alt: 'Realtor Basket #12, another view' }
       ],
       items: [['Water hyacinth basket', 'Basket'], ['Candle', '14.5 oz'], ['Coastal coffee mug', '1'], ['Cinnamon pecans', '6 oz'], ['Popcorn', '5.3 oz'], ['Coffee', '8 oz'], ['Saltwater taffy', '3 oz'], ['Pecan pralines', '2'], ['Peony goat milk soap', '3 oz'], ['Champagne glasses', '2'], ['Resin charcuterie board', '16 × 10 in']],
       material: 'hyacinth' },
