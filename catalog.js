@@ -105,7 +105,8 @@ window.GCG_CATALOG = {
         { src: 'assets/baskets/basket-01-6.webp', alt: 'Garlic olive oil bottle', gallery: false },
         { src: 'assets/baskets/basket-01-7.webp', alt: 'Blue and pink champagne flute set', gallery: false },
         { src: 'assets/baskets/basket-01-8.webp', alt: 'Deanan Kettle Popcorn', gallery: false },
-        { src: 'assets/baskets/basket-01-9.webp', alt: 'Deanan Buttery Popcorn', gallery: false }
+        { src: 'assets/baskets/basket-01-9.webp', alt: 'Deanan Buttery Popcorn', gallery: false },
+        { src: 'assets/baskets/basket-01-10.webp', alt: 'Small bushel basket', gallery: false }
       ],
       items: [['Small bushel basket', 'Basket'], ['Popcorn', '2.6 oz'], ['Honey', '1 lb'], ['Peony goat milk soap', '3 oz'], ['Jelly', '2 oz'], ['Olive oil', '2 oz'], ['Pecan pralines', '2']],
       material: 'bushel' },
@@ -120,7 +121,8 @@ window.GCG_CATALOG = {
         { src: 'assets/baskets/basket-02-7.webp', alt: 'Blue and pink champagne flute set', gallery: false },
         { src: 'assets/baskets/basket-02-8.webp', alt: 'Deanan Kettle Popcorn', gallery: false },
         { src: 'assets/baskets/basket-02-9.webp', alt: 'Deanan Buttery Popcorn', gallery: false },
-        { src: 'assets/baskets/basket-02-10.webp', alt: 'Colonial Candle Driftwood scented candle', gallery: false }
+        { src: 'assets/baskets/basket-02-10.webp', alt: 'Colonial Candle Driftwood scented candle', gallery: false },
+        { src: 'assets/baskets/basket-02-11.webp', alt: 'Small bushel basket', gallery: false }
       ],
       items: [['Small bushel basket', 'Basket'], ['Cinnamon pecans', '6 oz'], ['Pecan pralines', '2'], ['Jelly', '2 oz'], ['Peony goat milk soap', '3 oz'], ['Olive oil', '2 oz'], ['Honey', '1 lb'], ['Coastal coffee mug', '1']],
       material: 'bushel' },
@@ -138,7 +140,8 @@ window.GCG_CATALOG = {
         { src: 'assets/baskets/basket-03-10.webp', alt: 'Colonial Candle Driftwood scented candle', gallery: false },
         { src: 'assets/baskets/basket-03-11.webp', alt: 'Blue and sand sea turtle coffee mug', gallery: false },
         { src: 'assets/baskets/basket-03-12.webp', alt: 'Hebert Honey jar', gallery: false },
-        { src: 'assets/baskets/basket-03-13.webp', alt: 'Blue and white seashell tea towel', gallery: false }
+        { src: 'assets/baskets/basket-03-13.webp', alt: 'Blue and white seashell tea towel', gallery: false },
+        { src: 'assets/baskets/basket-03-14.webp', alt: 'Bushel basket', gallery: false }
       ],
       items: [['Bushel basket', 'Basket'], ['Candle', '14.5 oz'], ['Coastal coffee mug', '1'], ['Honey', '1 lb'], ['Peony goat milk soap', '3 oz'], ['Cinnamon pecans', '6 oz'], ['Pecan pralines', '2'], ['Saltwater taffy', '3 oz'], ['Coffee', '8 oz'], ['Popcorn', '3.5 oz'], ['Coastal tea towel', '1']],
       material: 'bushel' },
@@ -157,7 +160,8 @@ window.GCG_CATALOG = {
         { src: 'assets/baskets/basket-04-11.webp', alt: 'Blue and sand sea turtle coffee mug', gallery: false },
         { src: 'assets/baskets/basket-04-12.webp', alt: 'Hebert Honey jar', gallery: false },
         { src: 'assets/baskets/basket-04-13.webp', alt: 'Blue and white seashell tea towel', gallery: false },
-        { src: 'assets/baskets/basket-04-14.webp', alt: 'Yellow and white striped tea towel', gallery: false }
+        { src: 'assets/baskets/basket-04-14.webp', alt: 'Yellow and white striped tea towel', gallery: false },
+        { src: 'assets/baskets/basket-04-15.webp', alt: 'Bushel basket', gallery: false }
       ],
       items: [['Bushel basket', 'Basket'], ['Candle', '14.5 oz'], ['Coastal coffee mug', '1'], ['Honey', '1 lb'], ['Cinnamon pecans', '6 oz'], ['Coffee', '8 oz'], ['Popcorn', '5.3 oz'], ['Peony goat milk soap', '3 oz'], ['Jelly', '2 oz'], ['Pecan pralines', '2'], ['Saltwater taffy', '3 oz'], ['Olive oil', '2 oz']],
       material: 'bushel' },
@@ -176,7 +180,9 @@ window.GCG_CATALOG = {
         { src: 'assets/baskets/basket-05-11.webp', alt: 'Colonial Candle Ocean Storm scented candle', gallery: false },
         { src: 'assets/baskets/basket-05-12.webp', alt: 'Blue and sand sea turtle coffee mug', gallery: false },
         { src: 'assets/baskets/basket-05-13.webp', alt: 'Hebert Honey jar', gallery: false },
-        { src: 'assets/baskets/basket-05-14.webp', alt: 'Blue and white seashell tea towel', gallery: false }
+        { src: 'assets/baskets/basket-05-14.webp', alt: 'Blue and white seashell tea towel', gallery: false },
+        { src: 'assets/baskets/basket-05-15.webp', alt: 'Bushel basket', gallery: false },
+        { src: 'assets/baskets/basket-05-16.webp', alt: 'Blue and white seashell tea towel', gallery: false }
       ],
       items: [['Bushel basket', 'Basket'], ['Coastal coffee mug', '1'], ['Champagne glasses', '2'], ['Olive oil', '2 oz'], ['Popcorn', '3.5 oz'], ['Cinnamon pecans', '6 oz'], ['Pecan pralines', '2'], ['Coastal tea towels', '2'], ['Saltwater taffy', '3 oz'], ['Peony goat milk soap', '1'], ['Candle', '14.5 oz'], ['Honey', '1 lb']],
       material: 'bushel' },
@@ -213,7 +219,9 @@ window.GCG_CATALOG = {
         { src: 'assets/baskets/basket-07-10.webp', alt: 'Cherry preserves jar', gallery: false },
         { src: 'assets/baskets/basket-07-11.webp', alt: 'Turtle mug blue and sand', gallery: false },
         { src: 'assets/baskets/basket-07-12.webp', alt: 'Resin ocean cutting board', gallery: false },
-        { src: 'assets/baskets/basket-07-13.webp', alt: 'Turkish towel Salt Air and Sunshine', gallery: false }
+        { src: 'assets/baskets/basket-07-13.webp', alt: 'Turkish towel Salt Air and Sunshine', gallery: false },
+        { src: 'assets/baskets/basket-07-14.webp', alt: 'Welcome Home water hyacinth basket', gallery: false },
+        { src: 'assets/baskets/basket-07-15.webp', alt: 'Turtle mug blue and sand', gallery: false }
       ],
       items: [['Water hyacinth basket', 'Basket'], ['Popcorn', '3.5 oz'], ['Champagne glasses', '2'], ['Saltwater taffy', '6 oz'], ['Pecans', '6 oz'], ['Peony goat milk soap', '3 oz'], ['Olive oil', '2 oz'], ['Pecan praline', '1'], ['Jelly', '2 oz'], ['Turkish towel "Salt Air and Sunshine"', '40 × 70 in'], ['Coastal coffee mugs', '2']],
       material: 'hyacinth' },
@@ -233,7 +241,8 @@ window.GCG_CATALOG = {
         { src: 'assets/baskets/basket-08-12.webp', alt: 'Potter Country Store pecans white bag', gallery: false },
         { src: 'assets/baskets/basket-08-13.webp', alt: 'Potter Country Store pecans blue bag', gallery: false },
         { src: 'assets/baskets/basket-08-14.webp', alt: 'Resin ocean cutting board', gallery: false },
-        { src: 'assets/baskets/basket-08-15.webp', alt: 'Turkish towel Rockport royal blue', gallery: false }
+        { src: 'assets/baskets/basket-08-15.webp', alt: 'Turkish towel Rockport royal blue', gallery: false },
+        { src: 'assets/baskets/basket-08-16.webp', alt: 'Welcome Home water hyacinth basket', gallery: false }
       ],
       items: [['Water hyacinth basket', 'Basket'], ['Candle', '14.5 oz'], ['Saltwater taffy', '3 oz'], ['Coastal coffee mug', '1'], ['Cinnamon pecans', '6 oz'], ['Coffee', '8 oz'], ['Turkish towel "Rockport"', '40 × 70 in'], ['Peony goat milk soap', '3 oz'], ['Popcorn', '5 oz'], ['Pecan pralines', '2'], ['Jam', '16 oz']],
       material: 'hyacinth' },
@@ -254,7 +263,8 @@ window.GCG_CATALOG = {
         { src: 'assets/baskets/basket-09-13.webp', alt: 'Rockport TX towel', gallery: false },
         { src: 'assets/baskets/basket-09-14.webp', alt: 'Turtle mug pink and sand', gallery: false },
         { src: 'assets/baskets/basket-09-15.webp', alt: 'Welcome Home wicker basket', gallery: false },
-        { src: 'assets/baskets/basket-09-16.webp', alt: 'Turkish towel teal', gallery: false }
+        { src: 'assets/baskets/basket-09-16.webp', alt: 'Turkish towel teal', gallery: false },
+        { src: 'assets/baskets/basket-09-17.webp', alt: 'Welcome Home water hyacinth basket dark', gallery: false }
       ],
       items: [['Water hyacinth basket', 'Basket'], ['Candle', '14.5 oz'], ['Coastal coffee mug', '1'], ['Popcorn', '5 oz'], ['Cinnamon pecans', '6 oz'], ['Peony goat milk soap', '3 oz'], ['Saltwater taffy', '3 oz'], ['Jelly', '2 oz'], ['Pecan pralines', '2'], ['Turkish towel "Rockport"', '40 × 70 in'], ['Champagne glasses', '2'], ['Resin coasters', '2']],
       material: 'hyacinth' },
@@ -270,7 +280,8 @@ window.GCG_CATALOG = {
         { src: 'assets/baskets/basket-10-8.webp', alt: 'Flower candle', gallery: false },
         { src: 'assets/baskets/basket-10-9.webp', alt: 'Rockport coffee bag', gallery: false },
         { src: 'assets/baskets/basket-10-10.webp', alt: 'Vanilla popcorn', gallery: false },
-        { src: 'assets/baskets/basket-10-11.webp', alt: 'Cherry preserves jar', gallery: false }
+        { src: 'assets/baskets/basket-10-11.webp', alt: 'Cherry preserves jar', gallery: false },
+        { src: 'assets/baskets/basket-10-12.webp', alt: 'Bushel basket', gallery: false }
       ],
       items: [['Bushel basket', 'Basket'], ['Coastal coffee mug', '1'], ['Peony goat milk soap', '3 oz'], ['Jam', '16 oz'], ['Honey', '1 lb'], ['Champagne glasses', '2'], ['Cinnamon pecans', '6 oz'], ['Coffee', '8 oz'], ['Saltwater taffy', '3 oz'], ['Popcorn', '1.5 oz'], ['Resin charcuterie board', '16 × 10 in']],
       material: 'bushel' },
@@ -308,7 +319,8 @@ window.GCG_CATALOG = {
         { src: 'assets/baskets/basket-12-10.webp', alt: 'Basket item close-up', gallery: false },
         { src: 'assets/baskets/basket-12-11.webp', alt: 'Basket item close-up', gallery: false },
         { src: 'assets/baskets/basket-12-12.webp', alt: 'Basket item close-up', gallery: false },
-        { src: 'assets/baskets/basket-12-13.webp', alt: 'Basket item close-up', gallery: false }
+        { src: 'assets/baskets/basket-12-13.webp', alt: 'Basket item close-up', gallery: false },
+        { src: 'assets/baskets/basket-12-14.webp', alt: 'Welcome Home water hyacinth basket', gallery: false }
       ],
       items: [['Water hyacinth basket', 'Basket'], ['Candle', '14.5 oz'], ['Coastal coffee mug', '1'], ['Cinnamon pecans', '6 oz'], ['Popcorn', '5.3 oz'], ['Coffee', '8 oz'], ['Saltwater taffy', '3 oz'], ['Pecan pralines', '2'], ['Peony goat milk soap', '3 oz'], ['Champagne glasses', '2'], ['Resin charcuterie board', '16 × 10 in']],
       material: 'hyacinth' },
@@ -348,7 +360,8 @@ window.GCG_CATALOG = {
         { src: 'assets/baskets/basket-14-12.webp', alt: 'Basket item close-up', gallery: false },
         { src: 'assets/baskets/basket-14-13.webp', alt: 'Basket item close-up', gallery: false },
         { src: 'assets/baskets/basket-14-14.webp', alt: 'Basket item close-up', gallery: false },
-        { src: 'assets/baskets/basket-14-15.webp', alt: 'Basket item close-up', gallery: false }
+        { src: 'assets/baskets/basket-14-15.webp', alt: 'Basket item close-up', gallery: false },
+        { src: 'assets/baskets/basket-14-16.webp', alt: 'Welcome Home water hyacinth basket dark', gallery: false }
       ],
       items: [['Water hyacinth basket', 'Basket'], ['Coastal coffee mug', '1'], ['Jam', '16 oz'], ['Candle', '14.5 oz'], ['Cinnamon pecans', '6 oz'], ['Popcorn', '5.3 oz'], ['Resin turtle ornament', '1'], ['Pecan pralines', '2'], ['Saltwater taffy', '3 oz'], ['Coffee', '8 oz'], ['Turkish towel "Rockport"', '40 × 70 in'], ['Resin charcuterie board', '16 × 10 in']],
       material: 'hyacinth' }
